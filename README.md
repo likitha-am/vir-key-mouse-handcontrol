@@ -8,7 +8,7 @@ The system enables intuitive and hygienic interaction, making it suitable for im
 ---
 
 ##  Features
--  **Virtual Mouse** – Control mouse movement using hand position  
+-  **Virtual Mouse** – Control mouse movement using hand position 
 -  **Click Gestures** – Perform left and right clicks using finger gestures  
 -  **Virtual Keyboard** – Type using fingertip interaction on an on-screen keyboard  
 -  **Gesture Recognition** – Detect gestures such as open palm, closed fist, pointing, etc.  
@@ -33,7 +33,7 @@ The system enables intuitive and hygienic interaction, making it suitable for im
 5. Actions are reflected in real time on the system  
 
 ---
-4. Ensure your webcam is enabled  
+4. Ensure your webcam is enabled and no obstacles are disturbing
 
 ---
 
